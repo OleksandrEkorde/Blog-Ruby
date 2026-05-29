@@ -1,0 +1,20 @@
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dpujo5 sitelibdir\=./.gem.20260529-7256-dpujo5 clean
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dpujo5 sitelibdir\=./.gem.20260529-7256-dpujo5
+generating debug-x64-mingw-ucrt.def
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dpujo5 sitelibdir\=./.gem.20260529-7256-dpujo5 install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260529-7256-dpujo5/debug
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dpujo5 sitelibdir\=./.gem.20260529-7256-dpujo5 clean

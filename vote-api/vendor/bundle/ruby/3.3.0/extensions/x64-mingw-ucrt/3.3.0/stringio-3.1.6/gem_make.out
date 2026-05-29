@@ -1,0 +1,19 @@
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dzrjgz sitelibdir\=./.gem.20260529-7256-dzrjgz clean
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dzrjgz sitelibdir\=./.gem.20260529-7256-dzrjgz
+generating stringio-x64-mingw-ucrt.def
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dzrjgz sitelibdir\=./.gem.20260529-7256-dzrjgz install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260529-7256-dzrjgz
+
+current directory: C:/Users/alexd/OneDrive/Desktop/frontend3-5-main/vote-api/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260529-7256-dzrjgz sitelibdir\=./.gem.20260529-7256-dzrjgz clean
